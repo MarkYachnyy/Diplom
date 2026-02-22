@@ -1,0 +1,11 @@
+/.idea
+/__pycache__
+/venv
+/datasets
+/backgrounds
+/backgrounds_2
+/backgrounds_hollow
+/objects
+/objects_2
+/objects_2_big
+/test_images

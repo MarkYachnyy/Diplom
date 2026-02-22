@@ -1,0 +1,5 @@
+names:
+- tank
+nc: 1
+train: datasets\satellite_tanks_2\images\train
+val: datasets\satellite_tanks_2\images\val
